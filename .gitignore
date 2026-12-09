@@ -1,0 +1,28 @@
+# Ambiente virtual
+.venv/
+
+# Arquivos temporários do Python
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+
+# Planilhas com dados originais ou privados
+*.xlsx
+*.xls
+
+# Arquivo de backup local
+analise_backup.py
+
+# Configurações e segredos locais
+.env
+.env.*
+
+# Analise exploratoria original - revisar antes de publicar
+/analise.py
+
+# Dados originais e privados
+/data/
+
+# Graficos gerados com dados privados
+/reports/
